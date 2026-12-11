@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>멈춤 – 청소년 도박 예방 사이트</title>
+<meta name="claude:search" content="청소년 도박 예방을 위한 정보 사이트. 공공 통계 수치를 그래프로 보여주고, 9문항 도박 위험도 자가진단을 할 수 있으며, 도움받을 수 있는 상담 전화를 안내한다. 파란색 계열의 단순한 한국어 페이지.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--tx:#1b2433;--sub:#5b6577;--pri:#2457d6;--pri2:#e8efff;--ok:#1f9d6b;--warn:#e29a00;--mid:#e5702a;--bad:#d63b3b;--line:#dfe5f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151f;--card:#18202e;--tx:#eef2fa;--sub:#a3aec3;--pri:#7ea2ff;--pri2:#202c47;--line:#2a3548}}
+:root[data-theme="dark"]{--bg:#10151f;--card:#18202e;--tx:#eef2fa;--sub:#a3aec3;--pri:#7ea2ff;--pri2:#202c47;--line:#2a3548}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header{padding:28px 0 8px}
+h1{font-size:28px;margin:0 0 6px}
+h1 span{color:var(--pri)}
+header p{margin:0;color:var(--sub)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+nav a{padding:8px 14px;border-radius:99px;background:var(--pri2);color:var(--pri);text-decoration:none;font-weight:600;font-size:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+h2{font-size:20px;margin:0 0 4px}
+.lead{color:var(--sub);margin:0 0 16px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{background:var(--pri2);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:26px;color:var(--pri)}
+.stat small{color:var(--sub)}
+.bar{margin:10px 0}
+.bar .l{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.bar .t{height:12px;background:var(--pri2);border-radius:99px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--pri);border-radius:99px}
+h3{font-size:15px;margin:20px 0 4px}
+.q{padding:14px 0;border-top:1px solid var(--line)}
+.q p{margin:0 0 8px;font-weight:600}
+.opts{display:flex;gap:6px;flex-wrap:wrap}
+.opts label{flex:1 1 70px}
+.opts input{position:absolute;opacity:0}
+.opts span{display:block;text-align:center;padding:9px 2px;border:1px solid var(--line);border-radius:10px;font-size:14px;cursor:pointer}
+.opts input:checked+span{background:var(--pri);color:#fff;border-color:var(--pri)}
+.opts input:focus-visible+span{outline:2px solid var(--pri);outline-offset:2px}
+button{background:var(--pri);color:#fff;border:0;border-radius:12px;padding:13px 20px;font-size:16px;font-weight:700;cursor:pointer;width:100%;margin-top:8px}
+button.ghost{background:var(--pri2);color:var(--pri)}
+#res{display:none;margin-top:16px;border-radius:14px;padding:18px;border:2px solid var(--line)}
+#res h3{margin:0 0 4px;font-size:20px}
+.help{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.help a{display:block;text-decoration:none;color:var(--tx);background:var(--pri2);border-radius:12px;padding:14px}
+.help b{display:block;font-size:24px;color:var(--pri)}
+ul{padding-left:20px;margin:6px 0}
+footer{font-size:12px;color:var(--sub);padding:8px 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>도박, <span>멈춤</span></h1>
+  <p>숫자로 보는 청소년 도박 · 내 위험도 점검 · 도움 받는 곳</p>
+</header>
+<nav>
+  <a href="#data">통계 보기</a><a href="#check">자가진단</a><a href="#tips">예방 수칙</a><a href="#help">도움 받기</a>
+</nav>
+
+<section id="data">
+  <h2>숫자로 보는 청소년 도박</h2>
+  <p class="lead">2025년 청소년 도박 실태조사(한국도박문제예방치유원, 초4~고3 13,481명) 결과</p>
+  <div class="stats">
+    <div class="stat"><b>4.0%</b><small>평생 도박 경험률<br>(2024년 4.3%)</small></div>
+    <div class="stat"><b>19.4%</b><small>경험자 중 최근 6개월 지속<br>(2024년 19.1%)</small></div>
+    <div class="stat"><b>54.0%</b><small>도박 광고 노출 경험</small></div>
+    <div class="stat"><b>12.5세</b><small>도박 시작 평균 나이<br>(2024년 12.9세)</small></div>
+  </div>
+
+  <h3>어떤 도박을 해봤을까? (평생 경험 유형)</h3>
+  <div id="types"></div>
+
+  <h3>도박 광고는 어디서 볼까?</h3>
+  <div id="ads"></div>
+
+  <h3>왜 시작했을까? (1+2순위)</h3>
+  <div id="why"></div>
+
+  <h3>도박 소년범 평균 나이는 해마다 낮아지고 있어요</h3>
+  <div id="age"></div>
+  <p class="lead" style="margin-top:10px">경찰청 자료: 2019년 17.3세 → 2023년 16.1세. 5개년 선형추세는 연 약 0.3세씩 하락합니다.</p>
+</section>
+
+<section id="check">
+  <h2>도박 위험도 자가진단</h2>
+  <p class="lead">최근 1년 동안의 경험을 떠올려 답해 보세요. 공식 도박문제 선별검사(CPGI/PGSI) 방식의 9문항, 총점 0~27점입니다. 결과는 기기 안에서만 계산되고 저장되지 않아요.</p>
+  <div id="qs"></div>
+  <button id="go">결과 보기</button>
+  <div id="res" role="status" aria-live="polite"></div>
+</section>
+
+<section id="tips">
+  <h2>이것만은 지켜요</h2>
+  <ul>
+    <li><b>출처 모를 링크는 누르지 않기</b> — 문자·배너·SNS 광고가 가장 흔한 입구예요.</li>
+    <li><b>"한 번만" 제안은 거절하기</b> — 시작 이유 2위가 친구와 놀기 위해서(32.5%)였어요.</li>
+    <li><b>게임머니·미니게임도 돈이 걸리면 도박</b> — 온라인 미니게임 경험이 29.8%입니다.</li>
+    <li><b>잃은 돈을 되찾으려는 마음이 들면 멈추기</b> — 가장 위험한 신호예요.</li>
+    <li><b>내 계좌·명의를 빌려주지 않기</b> — 도박 범죄에 연루될 수 있어요.</li>
+  </ul>
+</section>
+
+<section id="help">
+  <h2>혼자 고민하지 마세요</h2>
+  <p class="lead">상담은 무료이며, 도박 문제는 의지가 아니라 도움으로 해결하는 문제예요.</p>
+  <div class="help">
+    <a href="tel:1336"><b>1336</b>도박문제 헬프라인 (24시간)</a>
+    <a href="tel:1388"><b>1388</b>청소년 상담전화</a>
+    <a href="tel:112"><b>112</b>불법도박 사이트·사기 신고</a>
+  </div>
+</section>
+
+<footer>
+  <p><b>출처</b> 한국도박문제예방치유원 「2025년 청소년 도박 실태조사」(국가통계승인 제469001호), 경찰청 도박 범죄소년 검거 현황(국회 제출·언론 보도 재인용), 건강보험심사평가원. 수치는 보도된 공개 자료를 정리한 것이므로 정확한 값은 원 보고서에서 확인하세요.</p>
+  <p>이 자가진단은 참고용 선별 도구이며 의학적 진단이 아닙니다.</p>
+</footer>
+</div>
+
+<script>
+const bars=(id,rows,max)=>{document.getElementById(id).innerHTML=rows.map(r=>`<div class="bar"><div class="l"><span>${r[0]}</span><b>${r[1]}%</b></div><div class="t"><i style="width:${r[1]/max*100}%"></i></div></div>`).join('')};
+bars('types',[['온라인 카지노 게임',35.8],['오프라인 복권',31.7],['온라인 미니게임',29.8],['온라인 화투게임',17.2],['온라인 스포츠 돈걸기',16.0],['온라인 복권',10.2]],40);
+bars('ads',[['인터넷 배너·팝업',38.7],['휴대전화 문자',33.6],['SNS 게시물',19.3]],40);
+bars('why',[['재미있을 것 같아서',58.5],['친구와 같이 놀기 위해',32.5],['친구·선후배의 추천',21.7]],60);
+document.getElementById('age').innerHTML=[['2019',17.3],['2020',17.1],['2021',16.6],['2022',16.5],['2023',16.1]].map(r=>`<div class="bar"><div class="l"><span>${r[0]}년</span><b>${r[1]}세</b></div><div class="t"><i style="width:${(r[1]-14)/4*100}%"></i></div></div>`).join('');
+
+const Q=['감당할 수 있는 금액보다 더 많은 돈을 걸었다','같은 재미를 느끼려고 점점 더 큰 금액을 걸었다','잃은 돈을 되찾으려고 다시 도박을 했다','도박할 돈을 마련하려고 돈을 빌리거나 물건을 팔았다','도박 때문에 내가 문제가 있다고 느꼈다','도박 때문에 불안·스트레스 등 건강에 문제가 생겼다','다른 사람이 내 도박을 문제라고 말했다','도박 때문에 나나 가족이 경제적으로 어려워졌다','도박을 한 것에 죄책감을 느꼈다'];
+const O=['전혀 아님','가끔','자주','거의 항상'];
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<div class="q"><p>${i+1}. ${q}</p><div class="opts">${O.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"><span>${o}</span></label>`).join('')}</div></div>`).join('');
+
+// 공식 CPGI 구간: 0 비문제 / 1-2 저위험 / 3-7 중위험 / 8+ 문제성
+function classify(s){
+  if(s===0)return{k:'비문제',c:'var(--ok)',t:'현재 도박 관련 위험 신호가 없어요. 앞으로도 도박 광고와 권유를 거절하는 습관을 유지하세요.'};
+  if(s<=2)return{k:'저위험',c:'var(--warn)',t:'약한 위험 신호가 있어요. 도박을 멀리하고, 돈이 걸린 게임은 시작하지 않는 것이 안전해요.'};
+  if(s<=7)return{k:'중위험',c:'var(--mid)',t:'위험 신호가 뚜렷해요. 혼자 해결하려 하지 말고 믿을 수 있는 어른이나 상담 전화(1336, 1388)에 이야기해 보세요.'};
+  return{k:'문제성 도박 가능성',c:'var(--bad)',t:'도박으로 인한 문제가 이미 생겼을 가능성이 커요. 지금 바로 1336(24시간)이나 1388에 연락해 도움을 받으세요.'};
+}
+document.getElementById('go').onclick=()=>{
+  const v=Q.map((_,i)=>document.querySelector(`input[name=q${i}]:checked`));
+  const r=document.getElementById('res');r.style.display='block';
+  if(v.some(x=>!x)){r.style.borderColor='var(--line)';r.innerHTML='<b>모든 문항에 답해 주세요.</b>';return}
+  const s=v.reduce((a,x)=>a+Number(x.value),0),c=classify(s);
+  r.style.borderColor=c.c;
+  r.innerHTML=`<h3 style="color:${c.c}">${c.k} · ${s}점 / 27점</h3><p style="margin:0 0 8px">${c.t}</p><small style="color:var(--sub)">구간: 0점 비문제 · 1~2점 저위험 · 3~7점 중위험 · 8점 이상 문제성</small>`;
+  r.scrollIntoView({behavior:'smooth',block:'nearest'});
+};
+</script>
+</body>
+</html>
